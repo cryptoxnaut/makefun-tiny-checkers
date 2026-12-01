@@ -1,11 +1,19 @@
-# Tiny Checkers
+# makefun-tiny-checkers
 
-A 4 KB Python checkers engine (English draughts, OpenSpiel rules) for the
-make.fun bounty `tiny-checkers-01-run-20261201`.
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/cryptoxnaut/makefun-tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/cryptoxnaut/makefun-tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-Bitboard move generation (compulsory captures, multi-jumps, crowning ends
-the move), alpha-beta search with a transposition table and capture
-quiescence, fixed node budget per move (deterministic, no clock). Plays
-the env at `MAKEFUN_ENV_URL`: `python3 -P -s main.py`.
+A 4 KB Python checkers engine (English draughts, OpenSpiel rules) for the make.fun bounty `tiny-checkers-01-run-20261201`.
 
-MIT licensed. Built from scratch in one session.
+Bitboard move generation (compulsory captures, multi-jumps, crowning ends the move), alpha-beta search with a transposition table and capture quiescence, fixed 30,000-node budget per move (deterministic, no clock). Plays the env at `MAKEFUN_ENV_URL`. Practice trials via the kit env: Elo 1191 and 1257 over 24 games each. MIT licensed. Built from scratch in one session.
+
+## Run it
+
+```sh
+python3 -P -s main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ba2vzz2t&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
