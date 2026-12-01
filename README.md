@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/cryptoxnaut/makefun-tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/cryptoxnaut/makefun-tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A 4 KB Python checkers engine (English draughts, OpenSpiel rules) for the make.fun bounty `tiny-checkers-01-run-20261201`.
+A 4 KB Python checkers engine (English draughts, OpenSpiel rules) built for the make.fun bounty `tiny-checkers-01-run-20261201`.
 
-Bitboard move generation (compulsory captures, multi-jumps, crowning ends the move), alpha-beta search with a transposition table and capture quiescence, fixed 30,000-node budget per move (deterministic, no clock). Plays the env at `MAKEFUN_ENV_URL`. Practice trials via the kit env: Elo 1191 and 1257 over 24 games each. MIT licensed. Built from scratch in one session.
+Bitboard move generation with compulsory captures, multi-jumps, and crowning ending the move; alpha-beta search with a transposition table and capture quiescence; a fixed 30,000-node budget per move, so play is deterministic with no clock. The engine talks to the env at `MAKEFUN_ENV_URL`. Practice trials through the kit env scored Elo 1191 and 1257 across 24 games each. MIT licensed, written from scratch.
 
 ## Run it
 
